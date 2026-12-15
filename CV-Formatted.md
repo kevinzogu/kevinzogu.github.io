@@ -14,7 +14,7 @@
 
 ## Professional Summary
 
-Senior Software Developer with 4+ years of experience building Java and Spring Boot systems for online gaming, core banking and payments. At **Sisal Hub Albania** (Flutter Entertainment group) I design Game Play Integration (GPI) modules, including the PokerStars integration, high-volume RESTful APIs for internal and B2B partners, and Kafka-based event-driven microservices on Docker and Kubernetes. Before that I spent three years full-time at **Facilization**, growing from intern to developer on Oracle Flexcube core banking and SWIFT/SEPA/TARGET2 payment modules for European and Middle Eastern banks, and leading the team through Flexcube 14.7 upgrades. Alongside my main role I work as a self-employed engineer and run Zogu Labs, my studio for SaaS products and custom software, and I have trained 100+ Java developers.
+Senior Software Developer with 4+ years of experience building Java and Spring Boot systems for online gaming, core banking and payments. At **Sisal Hub Albania** (Flutter Entertainment group) I design Game Play Integration (GPI) modules, including the PokerStars integration, high-volume RESTful APIs for internal and B2B partners, and Kafka-based event-driven microservices on Docker and Kubernetes. Before that I spent three years full-time at **Facilization**, growing from intern to developer on Oracle Flexcube core banking and SWIFT/SEPA/TARGET2 payment modules for European and Middle Eastern banks, and leading the team through Flexcube 14.7 upgrades. I also take on remote freelance backend projects. I have trained 100+ Java developers, and in my free time I experiment with side projects (zogulabs.com) in SaaS architecture and CI/CD.
 
 ---
 
@@ -102,14 +102,13 @@ Senior Software Developer with 4+ years of experience building Java and Spring B
 ---
 
 ### Senior Software Engineer (Freelance, Part-time)
-**Self-Employed · Zogu Labs** | *July 2022 - Present* | *Remote*
+**Self-Employed** | *July 2022 - Present* | *Remote*
 
 - Deliver end-to-end software engineering services to international clients on a remote contract basis, spanning architecture, development, and deployment
 - Design and build large-scale, high-availability backend systems using Java, Spring Boot, and microservices architecture
 - Develop RESTful APIs and system integrations, translating complex business requirements into production-ready solutions
 - Provide technical consulting, code reviews, and performance optimisation across the full software development lifecycle
 - Manage client relationships, project scoping, and delivery timelines independently
-- Founded Zogu Labs (2026), my software studio: multi-tenant SaaS products (Rental, Sofra) with tested per-tenant data isolation and shared CI/CD for all projects
 
 ---
 
