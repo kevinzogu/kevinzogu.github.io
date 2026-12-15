@@ -14,7 +14,7 @@
 
 ## Professional Summary
 
-Senior Software Developer with 4+ years of experience building Java and Spring Boot systems for online gaming, core banking and payments. At **Sisal Hub Albania** (Flutter Entertainment group) I design Game Play Integration (GPI) modules, including the PokerStars integration, high-volume RESTful APIs for internal and B2B partners, and Kafka-based event-driven microservices on Docker and Kubernetes. Before that I spent three years full-time at **Facilization** (now part-time), growing from intern to developer on Oracle Flexcube core banking and SWIFT/SEPA/TARGET2 payment modules for European and Middle Eastern banks, and leading the team through Flexcube 14.7 upgrades. I also take on remote freelance backend projects and have trained 100+ Java developers.
+Senior Software Developer with 4+ years of experience building Java and Spring Boot systems for online gaming, core banking and payments. At **Sisal Hub Albania** (Flutter Entertainment group) I design Game Play Integration (GPI) modules, including the PokerStars integration, high-volume RESTful APIs for internal and B2B partners, and Kafka-based event-driven microservices on Docker and Kubernetes. Before that I spent three years full-time at **Facilization**, growing from intern to developer on Oracle Flexcube core banking and SWIFT/SEPA/TARGET2 payment modules for European and Middle Eastern banks, and leading the team through Flexcube 14.7 upgrades. I also take on remote freelance backend projects and have trained 100+ Java developers.
 
 ---
 
@@ -49,7 +49,7 @@ Senior Software Developer with 4+ years of experience building Java and Spring B
 ---
 
 ### Software Developer
-**Facilization** | *November 2023 - Present (part-time since June 2025)*
+**Facilization** | *November 2023 - June 2025*
 
 - Spearheaded development and integration of Oracle Flexcube Universal Banking and OBPM solutions for multiple financial institutions across Europe and the Middle East
 - Led requirements analysis and authored comprehensive Functional Specifications (FS), Requirements Specifications (RS), and Development Specifications (DS) documentation
