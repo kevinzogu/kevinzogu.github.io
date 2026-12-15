@@ -8,7 +8,7 @@
 
 | 📞 Phone | ✉️ Email | 🔗 LinkedIn | 📍 Location |
 |----------|----------|-------------|-------------|
-| +355 68 39 03 809 | kevinzogu@gmail.com | [linkedin.com/in/kevinzogu](https://www.linkedin.com/in/kevin-zogu-b08ab0112/) | Tirana, Albania |
+| +355 68 39 03 809 | kevinzogu@gmail.com | [linkedin.com/in/kevin-zogu-b08ab0112](https://www.linkedin.com/in/kevin-zogu-b08ab0112/) | Tirana, Albania |
 
 ---
 
@@ -102,13 +102,14 @@ Senior Software Developer with 4+ years of experience building Java and Spring B
 ---
 
 ### Senior Software Engineer (Freelance, Part-time)
-**Self-Employed** | *July 2022 - Present* | *Remote*
+**Self-Employed · Zogu Labs** | *July 2022 - Present* | *Remote*
 
 - Deliver end-to-end software engineering services to international clients on a remote contract basis, spanning architecture, development, and deployment
 - Design and build large-scale, high-availability backend systems using Java, Spring Boot, and microservices architecture
 - Develop RESTful APIs and system integrations, translating complex business requirements into production-ready solutions
 - Provide technical consulting, code reviews, and performance optimisation across the full software development lifecycle
 - Manage client relationships, project scoping, and delivery timelines independently
+- Founded Zogu Labs (2026), my software studio: multi-tenant SaaS products (Rental, Sofra) with tested per-tenant data isolation and shared CI/CD for all projects
 
 ---
 
